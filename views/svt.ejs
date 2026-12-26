@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>韓国アイドルグループ一覧</title>
+</head>
+<body>
+  <h1>韓国アイドルグループ紹介</h1>
+
+  <p>韓国アイドルグループの情報を管理するアプリです。</p>
+
+  <a href="/svt/new">新しいグループを登録</a>
+
+  <hr>
+
+  <table border="1" cellpadding="10">
+    <tr>
+      <th>ID</th>
+      <th>グループ名</th>
+      <th>種類</th>
+      <th>デビュー日</th>
+      <th>操作</th>
+    </tr>
+
+    <% members.forEach(member => { %>
+      <tr>
+        <td><%= member.id %></td>
+        <td><%= member.name %></td>
+        <td><%= member.unit %></td>
+        <td><%= member.debut %></td>
+        <td>
+          <a href="/svt/<%= member.id %>">詳細を見る</a>
+          |
+          <a href="/svt/<%= member.id %>/edit">編集</a>
+        </td>
+      </tr>
+    <% }) %>
+  </table>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>メンバー編集</title>
+</head>
+
+<body>
+
+<h1>メンバー情報の編集</h1>
+
+<form action="/svt/<%= member.id %>/update" method="POST">
+
+<p>
+名前：
+<input type="text"
+       name="name"
+       value="<%= member.name %>"
+       required>
+</p>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>グループ編集</title>
+</head>
+<body>
+  <h1>韓国アイドルグループ編集</h1>
+
+  <form action="/svt/<%= member.id %>/edit" method="POST">
+
+    <p>
+      グループ名：<br>
+      <input type="text" name="name"
+             value="<%= member.name %>" required>
+    </p>
+
+    <p>
+      種類：<br>
+      <select name="unit">
+        <option value="BOY GROUP"
+          <%= member.unit === "BOY GROUP" ? "selected" : "" %>>
+          BOY GROUP
+        </option>
+        <option value="GIRL GROUP"
+          <%= member.unit === "GIRL GROUP" ? "selected" : "" %>>
+          GIRL GROUP
+        </option>
+      </select>
+    </p>
+
+    <p>
+      デビュー日：<br>
+      <input type="date" name="debut"
+             value="<%= member.debut %>" required>
+    </p>
+
+    <button type="submit">更新する</button>
+
+  </form>
+
+  <br>
+
+  <a href="/svt">一覧に戻る</a>
+</body>
+<html>

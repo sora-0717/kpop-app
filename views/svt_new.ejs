@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>グループ新規登録</title>
+</head>
+<body>
+  <h1>韓国アイドルグループ新規登録</h1>
+
+  <form action="/svt" method="POST">
+
+    <p>
+      グループ名：<br>
+      <input type="text" name="name" required>
+    </p>
+
+    <p>
+      種類：<br>
+      <select name="unit">
+        <option value="BOY GROUP">BOY GROUP</option>
+        <option value="GIRL GROUP">GIRL GROUP</option>
+      </select>
+    </p>
+
+    <p>
+      デビュー日：<br>
+      <input type="date" name="debut" required>
+    </p>
+
+    <button type="submit">登録する</button>
+
+  </form>
+
+  <br>
+
+  <a href="/svt">一覧に戻る</a>
+</body>
+</html>
